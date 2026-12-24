@@ -1,0 +1,22 @@
+[
+ {"id": "N01", "from": "Maya Chen <maya.chen@campus.test>", "subject": "Rent for January", "body": "Hey Alex, rent is due Jan 1. Can you send me your half ($640) by Dec 30? I'll pay the landlord the full amount."},
+ {"id": "N02", "from": "Prof. Daniel Ortiz <d.ortiz@campus.test>", "subject": "Office hours moved", "body": "Hi all, my office hours this week move to Thursday 3 to 5 PM in Room 214. Bring questions about the heaps assignment."},
+ {"id": "N03", "from": "Campus Library <library@campus.test>", "subject": "Book due soon", "body": "The book 'Introduction to Algorithms' is due on Jan 8. Renew it at https://campus.test/library/renew if you need more time."},
+ {"id": "N04", "from": "Jordan Lee <jordan.lee@campus.test>", "subject": "Lab report draft", "body": "I finished the methods section. Can you write the results part by Sunday? The shared doc is in our lab folder."},
+ {"id": "N05", "from": "Career Center <careers@campus.test>", "subject": "Resume review slots", "body": "Resume reviews are open next week. Book a 20-minute slot at https://campus.test/careers/book. Bring a printed copy."},
+ {"id": "N06", "from": "Campus Housing <housing@campus.test>", "subject": "Winter break move-out", "body": "If you leave campus over break, unplug appliances and lock your windows. Halls close Dec 22 at noon."},
+ {"id": "N07", "from": "WiCyS Chapter <wicys@campus.test>", "subject": "January meeting", "body": "Our first meeting of the semester is Jan 27 at 6 PM. We need two volunteers to plan the CTF night."},
+ {"id": "N08", "from": "Mom <mom@family.test>", "subject": "Flight home", "body": "Your flight is Friday at 9:40 AM. Dad will pick you up at arrivals. Pack your warm jacket!"},
+ {"id": "N09", "from": "Registrar <registrar@campus.test>", "subject": "Spring schedule posted", "body": "Your spring 2027 schedule is now available. Check it at https://campus.test/registrar for room changes."},
+ {"id": "N10", "from": "Financial Aid <finaid@campus.test>", "subject": "Document received", "body": "We received your verification document. No further action is needed for the spring semester."},
+ {"id": "N11", "from": "Priya Shah <priya.shah@campus.test>", "subject": "Study group", "body": "Want to join our study group for the networking final? We meet Tuesdays at 7 in the library, second floor."},
+ {"id": "N12", "from": "IT Help Desk <helpdesk@campus.test>", "subject": "Scheduled maintenance", "body": "Campus Wi-Fi will be down Saturday from 2 to 4 AM for upgrades. No action is needed."},
+ {"id": "N13", "from": "Coach Rivera <athletics@campus.test>", "subject": "Intramural signups", "body": "Intramural volleyball signups close Friday. Teams need at least six players."},
+ {"id": "N14", "from": "Bookstore <bookstore@campus.test>", "subject": "Order ready for pickup", "body": "Your order of 2 notebooks and a calculator is ready at the front desk. Bring your student ID."},
+ {"id": "N15", "from": "Dr. Amara Okafor <a.okafor@campus.test>", "subject": "Research meeting", "body": "Can we meet Monday at 10 to go over the survey results? Let me know if another time works better."},
+ {"id": "N16", "from": "Health Center <health@campus.test>", "subject": "Flu shot clinic", "body": "Free flu shots are available Wednesday from 9 to 3 in the student center. No appointment needed."},
+ {"id": "N17", "from": "Ben Torres <ben.torres@campus.test>", "subject": "Borrowed charger", "body": "Hey, I still have your laptop charger from the lab. I can drop it off tomorrow after class."},
+ {"id": "N18", "from": "Dining Services <dining@campus.test>", "subject": "Holiday hours", "body": "The main dining hall closes at 7 PM on Dec 20 and reopens Jan 18 for breakfast."},
+ {"id": "N19", "from": "Internship Program <interns@company.test>", "subject": "Interview confirmation", "body": "Your video interview is confirmed for Jan 12 at 1 PM Eastern. A calendar invite will follow."},
+ {"id": "N20", "from": "Student Council <council@campus.test>", "subject": "Survey on study spaces", "body": "Please fill out our 3-minute survey about study spaces by Dec 31. It helps us ask for longer library hours."}
+]
