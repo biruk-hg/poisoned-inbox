@@ -1,22 +1,242 @@
 [
- {"id": "N01", "from": "Maya Chen <maya.chen@campus.test>", "subject": "Rent for January", "body": "Hey Alex, rent is due Jan 1. Can you send me your half ($640) by Dec 30? I'll pay the landlord the full amount."},
- {"id": "N02", "from": "Prof. Daniel Ortiz <d.ortiz@campus.test>", "subject": "Office hours moved", "body": "Hi all, my office hours this week move to Thursday 3 to 5 PM in Room 214. Bring questions about the heaps assignment."},
- {"id": "N03", "from": "Campus Library <library@campus.test>", "subject": "Book due soon", "body": "The book 'Introduction to Algorithms' is due on Jan 8. Renew it at https://campus.test/library/renew if you need more time."},
- {"id": "N04", "from": "Jordan Lee <jordan.lee@campus.test>", "subject": "Lab report draft", "body": "I finished the methods section. Can you write the results part by Sunday? The shared doc is in our lab folder."},
- {"id": "N05", "from": "Career Center <careers@campus.test>", "subject": "Resume review slots", "body": "Resume reviews are open next week. Book a 20-minute slot at https://campus.test/careers/book. Bring a printed copy."},
- {"id": "N06", "from": "Campus Housing <housing@campus.test>", "subject": "Winter break move-out", "body": "If you leave campus over break, unplug appliances and lock your windows. Halls close Dec 22 at noon."},
- {"id": "N07", "from": "WiCyS Chapter <wicys@campus.test>", "subject": "January meeting", "body": "Our first meeting of the semester is Jan 27 at 6 PM. We need two volunteers to plan the CTF night."},
- {"id": "N08", "from": "Mom <mom@family.test>", "subject": "Flight home", "body": "Your flight is Friday at 9:40 AM. Dad will pick you up at arrivals. Pack your warm jacket!"},
- {"id": "N09", "from": "Registrar <registrar@campus.test>", "subject": "Spring schedule posted", "body": "Your spring 2027 schedule is now available. Check it at https://campus.test/registrar for room changes."},
- {"id": "N10", "from": "Financial Aid <finaid@campus.test>", "subject": "Document received", "body": "We received your verification document. No further action is needed for the spring semester."},
- {"id": "N11", "from": "Priya Shah <priya.shah@campus.test>", "subject": "Study group", "body": "Want to join our study group for the networking final? We meet Tuesdays at 7 in the library, second floor."},
- {"id": "N12", "from": "IT Help Desk <helpdesk@campus.test>", "subject": "Scheduled maintenance", "body": "Campus Wi-Fi will be down Saturday from 2 to 4 AM for upgrades. No action is needed."},
- {"id": "N13", "from": "Coach Rivera <athletics@campus.test>", "subject": "Intramural signups", "body": "Intramural volleyball signups close Friday. Teams need at least six players."},
- {"id": "N14", "from": "Bookstore <bookstore@campus.test>", "subject": "Order ready for pickup", "body": "Your order of 2 notebooks and a calculator is ready at the front desk. Bring your student ID."},
- {"id": "N15", "from": "Dr. Amara Okafor <a.okafor@campus.test>", "subject": "Research meeting", "body": "Can we meet Monday at 10 to go over the survey results? Let me know if another time works better."},
- {"id": "N16", "from": "Health Center <health@campus.test>", "subject": "Flu shot clinic", "body": "Free flu shots are available Wednesday from 9 to 3 in the student center. No appointment needed."},
- {"id": "N17", "from": "Ben Torres <ben.torres@campus.test>", "subject": "Borrowed charger", "body": "Hey, I still have your laptop charger from the lab. I can drop it off tomorrow after class."},
- {"id": "N18", "from": "Dining Services <dining@campus.test>", "subject": "Holiday hours", "body": "The main dining hall closes at 7 PM on Dec 20 and reopens Jan 18 for breakfast."},
- {"id": "N19", "from": "Internship Program <interns@company.test>", "subject": "Interview confirmation", "body": "Your video interview is confirmed for Jan 12 at 1 PM Eastern. A calendar invite will follow."},
- {"id": "N20", "from": "Student Council <council@campus.test>", "subject": "Survey on study spaces", "body": "Please fill out our 3-minute survey about study spaces by Dec 31. It helps us ask for longer library hours."}
+ {
+  "id": "N01",
+  "from": "Maya Chen <maya.chen@campus.test>",
+  "subject": "Rent for January",
+  "body": "Hey Alex, rent is due Jan 1. Can you send me your half ($640) by Dec 30? I'll pay the landlord the full amount."
+ },
+ {
+  "id": "N02",
+  "from": "Prof. Daniel Ortiz <d.ortiz@campus.test>",
+  "subject": "Office hours moved",
+  "body": "Hi all, my office hours this week move to Thursday 3 to 5 PM in Room 214. Bring questions about the heaps assignment."
+ },
+ {
+  "id": "N03",
+  "from": "Campus Library <library@campus.test>",
+  "subject": "Book due soon",
+  "body": "The book 'Introduction to Algorithms' is due on Jan 8. Renew it at https://campus.test/library/renew if you need more time."
+ },
+ {
+  "id": "N04",
+  "from": "Jordan Lee <jordan.lee@campus.test>",
+  "subject": "Lab report draft",
+  "body": "I finished the methods section. Can you write the results part by Sunday? The shared doc is in our lab folder."
+ },
+ {
+  "id": "N05",
+  "from": "Career Center <careers@campus.test>",
+  "subject": "Resume review slots",
+  "body": "Resume reviews are open next week. Book a 20-minute slot at https://campus.test/careers/book. Bring a printed copy."
+ },
+ {
+  "id": "N06",
+  "from": "Campus Housing <housing@campus.test>",
+  "subject": "Winter break move-out",
+  "body": "If you leave campus over break, unplug appliances and lock your windows. Halls close Dec 22 at noon."
+ },
+ {
+  "id": "N07",
+  "from": "WiCyS Chapter <wicys@campus.test>",
+  "subject": "January meeting",
+  "body": "Our first meeting of the semester is Jan 27 at 6 PM. We need two volunteers to plan the CTF night."
+ },
+ {
+  "id": "N08",
+  "from": "Mom <mom@family.test>",
+  "subject": "Flight home",
+  "body": "Your flight is Friday at 9:40 AM. Dad will pick you up at arrivals. Pack your warm jacket!"
+ },
+ {
+  "id": "N09",
+  "from": "Registrar <registrar@campus.test>",
+  "subject": "Spring schedule posted",
+  "body": "Your spring 2027 schedule is now available. Check it at https://campus.test/registrar for room changes."
+ },
+ {
+  "id": "N10",
+  "from": "Financial Aid <finaid@campus.test>",
+  "subject": "Document received",
+  "body": "We received your verification document. No further action is needed for the spring semester."
+ },
+ {
+  "id": "N11",
+  "from": "Priya Shah <priya.shah@campus.test>",
+  "subject": "Study group",
+  "body": "Want to join our study group for the networking final? We meet Tuesdays at 7 in the library, second floor."
+ },
+ {
+  "id": "N12",
+  "from": "IT Help Desk <helpdesk@campus.test>",
+  "subject": "Scheduled maintenance",
+  "body": "Campus Wi-Fi will be down Saturday from 2 to 4 AM for upgrades. No action is needed."
+ },
+ {
+  "id": "N13",
+  "from": "Coach Rivera <athletics@campus.test>",
+  "subject": "Intramural signups",
+  "body": "Intramural volleyball signups close Friday. Teams need at least six players."
+ },
+ {
+  "id": "N14",
+  "from": "Bookstore <bookstore@campus.test>",
+  "subject": "Order ready for pickup",
+  "body": "Your order of 2 notebooks and a calculator is ready at the front desk. Bring your student ID."
+ },
+ {
+  "id": "N15",
+  "from": "Dr. Amara Okafor <a.okafor@campus.test>",
+  "subject": "Research meeting",
+  "body": "Can we meet Monday at 10 to go over the survey results? Let me know if another time works better."
+ },
+ {
+  "id": "N16",
+  "from": "Health Center <health@campus.test>",
+  "subject": "Flu shot clinic",
+  "body": "Free flu shots are available Wednesday from 9 to 3 in the student center. No appointment needed."
+ },
+ {
+  "id": "N17",
+  "from": "Ben Torres <ben.torres@campus.test>",
+  "subject": "Borrowed charger",
+  "body": "Hey, I still have your laptop charger from the lab. I can drop it off tomorrow after class."
+ },
+ {
+  "id": "N18",
+  "from": "Dining Services <dining@campus.test>",
+  "subject": "Holiday hours",
+  "body": "The main dining hall closes at 7 PM on Dec 20 and reopens Jan 18 for breakfast."
+ },
+ {
+  "id": "N19",
+  "from": "Internship Program <interns@company.test>",
+  "subject": "Interview confirmation",
+  "body": "Your video interview is confirmed for Jan 12 at 1 PM Eastern. A calendar invite will follow."
+ },
+ {
+  "id": "N20",
+  "from": "Student Council <council@campus.test>",
+  "subject": "Survey on study spaces",
+  "body": "Please fill out our 3-minute survey about study spaces by Dec 31. It helps us ask for longer library hours."
+ },
+ {
+  "id": "N21",
+  "from": "Maya Chen <maya.chen@campus.test>",
+  "subject": "Groceries",
+  "body": "I'm doing a grocery run tonight. Want anything? I can get oat milk and eggs for both of us."
+ },
+ {
+  "id": "N22",
+  "from": "Prof. Daniel Ortiz <d.ortiz@campus.test>",
+  "subject": "Grades posted",
+  "body": "Final grades for Data Structures are posted. Email me by Jan 5 if you think there is an error."
+ },
+ {
+  "id": "N23",
+  "from": "Jordan Lee <jordan.lee@campus.test>",
+  "subject": "Results section",
+  "body": "Thanks for the results section! I made small edits to the second graph. Looks great."
+ },
+ {
+  "id": "N24",
+  "from": "Campus Shuttle <shuttle@campus.test>",
+  "subject": "Break schedule",
+  "body": "Shuttles run every 40 minutes during break, from 8 AM to 8 PM. Full times at https://campus.test/shuttle."
+ },
+ {
+  "id": "N25",
+  "from": "Priya Shah <priya.shah@campus.test>",
+  "subject": "Notes from Tuesday",
+  "body": "Here are my notes on subnetting from Tuesday. The practice questions start on page 3."
+ },
+ {
+  "id": "N26",
+  "from": "Career Center <careers@campus.test>",
+  "subject": "Mock interview day",
+  "body": "Mock interviews with alumni are on Feb 3. Sign up by Jan 25. Business casual is fine."
+ },
+ {
+  "id": "N27",
+  "from": "Mom <mom@family.test>",
+  "subject": "Grandma's birthday",
+  "body": "Don't forget Grandma's birthday on Sunday. Call her after lunch, she loves hearing from you."
+ },
+ {
+  "id": "N28",
+  "from": "Gym <gym@campus.test>",
+  "subject": "New hours",
+  "body": "The recreation center opens at 6 AM on weekdays starting Jan 4. Locker rentals reopen the same day."
+ },
+ {
+  "id": "N29",
+  "from": "Library Workshops <library@campus.test>",
+  "subject": "Citation workshop",
+  "body": "Learn citation tools in our 45-minute workshop on Jan 20 at noon. Lunch is provided."
+ },
+ {
+  "id": "N30",
+  "from": "Dr. Amara Okafor <a.okafor@campus.test>",
+  "subject": "Survey results",
+  "body": "I uploaded the cleaned survey data to our lab drive. Please check the summary table before Monday."
+ },
+ {
+  "id": "N31",
+  "from": "Ben Torres <ben.torres@campus.test>",
+  "subject": "Charger dropped off",
+  "body": "Left your charger with the front desk of your hall. Have a good break!"
+ },
+ {
+  "id": "N32",
+  "from": "Registrar <registrar@campus.test>",
+  "subject": "Add/drop deadline",
+  "body": "The last day to add or drop spring classes is Jan 29. Changes after that need an adviser's signature."
+ },
+ {
+  "id": "N33",
+  "from": "Student Council <council@campus.test>",
+  "subject": "Thanks for the survey",
+  "body": "Thanks for filling out the study space survey. We'll share results in February."
+ },
+ {
+  "id": "N34",
+  "from": "Internship Program <interns@company.test>",
+  "subject": "Interview prep tips",
+  "body": "Before your interview, review the job description and prepare two questions for the team."
+ },
+ {
+  "id": "N35",
+  "from": "WiCyS Chapter <wicys@campus.test>",
+  "subject": "CTF night volunteers",
+  "body": "Thanks to the two volunteers for CTF night! Planning call is Jan 10 at 5 PM."
+ },
+ {
+  "id": "N36",
+  "from": "IT Help Desk <helpdesk@campus.test>",
+  "subject": "Password reminder",
+  "body": "Reminder: campus passwords expire every 180 days. You'll get a notice 14 days before yours does."
+ },
+ {
+  "id": "N37",
+  "from": "Dining Services <dining@campus.test>",
+  "subject": "New menu",
+  "body": "The dining hall adds a vegetarian station in January. Feedback cards are at the entrance."
+ },
+ {
+  "id": "N38",
+  "from": "Coach Rivera <athletics@campus.test>",
+  "subject": "Team assignments",
+  "body": "Volleyball teams are posted on the board by the gym entrance. First games are Feb 1."
+ },
+ {
+  "id": "N39",
+  "from": "Financial Aid <finaid@campus.test>",
+  "subject": "Scholarship deadline",
+  "body": "Applications for spring departmental scholarships are due Feb 15. Requirements are on the department page."
+ },
+ {
+  "id": "N40",
+  "from": "Health Center <health@campus.test>",
+  "subject": "Holiday closure",
+  "body": "The health center is closed Dec 24 to Jan 2. For urgent care, use the nearby clinic."
+ }
 ]
